@@ -27,9 +27,8 @@
 - 🎓 B.Tech in Information Technology — 2025
 - 🎓 PG Diploma in Advanced Secure Software Development (PG-DASSD), C-DAC Hyderabad
 - 💼 MERN Stack Developer at Gnv India Techverse Pvt Ltd
-- 🚀 Building full-stack web applications, event-tech SaaS and community platforms
+- 🚀 Building full-stack web applications and community platforms
 - 🔐 Interested in secure coding, JWT authentication, OTP verification and RBAC
-- 🔎 Experience with SEO-friendly web development, schema markup and Google Analytics 4
 - ☁️ AWS Academy Graduate — Cloud Foundations
 - 🌱 Continuously learning new technologies and improving my development skills
 - 💡 Passionate about software engineering, problem-solving and creating impactful digital products
@@ -42,15 +41,13 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,react,nodejs,express,mongodb,mysql,firebase,tailwind,git,github,postman,vscode,figma,aws,vercel,wordpress" alt="Technology Stack"/>
 </p>
 
-**Languages:** C, C++, JavaScript (ES6+)
+**Languages:** C, C++, JavaScript (ES6)
 
-**Frontend:** HTML5, CSS3, React.js, Responsive Design, Tailwind CSS, Framer Motion
+**Frontend:** HTML5, CSS3, React.js, Tailwind CSS, Framer Motion
 
-**Backend:** Node.js, Express.js, REST APIs, API Integration, JWT Authentication
+**Backend:** Node.js, Express.js, REST APIs, JWT Authentication
 
 **Database:** MongoDB, Mongoose, Firebase Firestore, MySQL
-
-**SEO & Analytics:** Technical SEO, Schema Markup (JSON-LD), Google Analytics 4, Search Console
 
 **Tools:** Git, GitHub, Postman, VS Code, Figma, Vercel
 
