@@ -91,14 +91,6 @@
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AwadhnareshNayak&theme=tokyo-night" alt="GitHub Contribution Graph"/>
-</p>
-
----
-
 ## 💼 Featured Projects
 
 ### ⭐ [IndoreExhibition.com](https://indoreexhibition.com)
