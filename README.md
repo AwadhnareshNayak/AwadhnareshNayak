@@ -77,7 +77,7 @@
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AwadhnareshNayak&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img src="https://YOUR-STATS-APP.vercel.app/api?username=AwadhnareshNayak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwadhnareshNayak&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
@@ -86,7 +86,7 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://YOUR-APP.vercel.app/?user=AwadhnareshNayak&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://YOUR-STREAK-APP.vercel.app/?user=AwadhnareshNayak&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
