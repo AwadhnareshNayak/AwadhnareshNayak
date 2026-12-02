@@ -86,7 +86,7 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AwadhnareshNayak&theme=tokyonight&hide_border=true&cache_seconds=3600" alt="GitHub Streak"/>
+  <img src="https://YOUR-APP.vercel.app/?user=AwadhnareshNayak&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
