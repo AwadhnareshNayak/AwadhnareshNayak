@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Software+Engineer;Full+Stack+Developer;React+%7C+Node.js+%7C+Express.js;MongoDB+%7C+REST+APIs;Building+Secure+Web+Applications" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Software+Engineer;Full+Stack+Developer;React+%7C+Node.js+%7C+Express.js;MongoDB+%7C+REST+APIs;Building+Secure+Web+Applications" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -74,14 +74,27 @@
 
 ---
 
-## 📊 GitHub Overview, Streak & Contributions
+## 📊 GitHub Overview
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AwadhnareshNayak&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwadhnareshNayak&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
+---
+
+## 🔥 GitHub Streak
+
 <p align="center">
-  <img src="https://ghchart.rshah.org/7C3AED/AwadhnareshNayak" alt="GitHub Contribution Graph"/>
+  <img src="https://streak-stats.demolab.com?user=AwadhnareshNayak&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AwadhnareshNayak&theme=tokyo-night" alt="GitHub Contribution Graph"/>
 </p>
 
 ---
